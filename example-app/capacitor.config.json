@@ -11,7 +11,7 @@
       "version": "1.0.0"
     },
     "SplashScreen": {
-      "launchAutoHide": false
+      "launchAutoHide": true
     }
   }
 }
