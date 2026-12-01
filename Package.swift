@@ -10,15 +10,14 @@ let package = Package(
             targets: ["CapacitorSupabasePlugin"])
     ],
     dependencies: [
-        .package(url: "https://github.com/ionic-team/capacitor-swift-pm.git", from: "8.0.0"),
+        .package(url: "https://github.com/ionic-team/capacitor.git", from: "9.0.0"),
         .package(url: "https://github.com/supabase/supabase-swift.git", from: "2.0.0")
     ],
     targets: [
         .target(
             name: "CapacitorSupabasePlugin",
             dependencies: [
-                .product(name: "Capacitor", package: "capacitor-swift-pm"),
-                .product(name: "Cordova", package: "capacitor-swift-pm"),
+                .product(name: "Capacitor", package: "capacitor"),
                 .product(name: "Supabase", package: "supabase-swift")
             ],
             path: "ios/Sources/CapacitorSupabasePlugin"),
